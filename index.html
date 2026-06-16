@@ -1,42 +1,29 @@
-body {
-  font-family: Arial, sans-serif;
-  background: #121212;
-  color: white;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aventura Sombria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-.container {
-  background: #1e1e1e;
-  padding: 20px;
-  border-radius: 10px;
-  width: 300px;
-  text-align: center;
-}
+  <!-- TELA DE CAPA -->
+  <div class="capa" id="capa">
+    <h1>Aventura Sombria</h1>
+    <p>Uma jornada onde suas escolhas mudam o destino.</p>
+    <button onclick="iniciarJogo()">Iniciar Aventura</button>
+  </div>
 
-input[type="text"] {
-  width: 100%;
-  padding: 8px;
-  margin-top: 10px;
-}
+  <!-- TELA DO JOGO (começa escondida) -->
+  <div class="jogo" id="jogo">
+    <h2>Você acorda em uma floresta escura...</h2>
+    <p>O que você faz?</p>
 
-button {
-  margin-top: 10px;
-  padding: 10px;
-  cursor: pointer;
-  border: none;
-  background: #4caf50;
-  color: white;
-  border-radius: 5px;
-}
+    <button>Explorar</button>
+    <button>Ficar parado</button>
+  </div>
 
-.opcoes {
-  text-align: left;
-  margin-top: 10px;
-}
-
-.resultado {
-  margin-top: 10px;
-}
+  <script src="script.js"></script>
+</body>
+</html>

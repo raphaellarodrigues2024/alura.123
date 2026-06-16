@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+/* TELA DE CAPA */
+.capa {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: url("https://images.unsplash.com/photo-1520962917960-2a3f7c7f5f8b") no-repeat center;
+  background-size: cover;
+}
+
+.capa h1 {
+  font-size: 50px;
+  text-shadow: 2px 2px 10px black;
+}
+
+.capa p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 5px black;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background: #ffcc00;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+/* TELA DO JOGO */
+.jogo {
+  display: none;
+  padding: 40px;
+}
